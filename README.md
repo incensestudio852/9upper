@@ -1,12 +1,22 @@
 # Bluff Master · 吹水王
 
-[![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/incensestudio)
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/incensestudio)
 
 **English** · [繁體中文](README.zh-TW.md)
 
 **Play live:** https://9upper.incensestudio852.workers.dev
 
 A real-time multiplayer bluffing party game for **3 to 10 players** — no sign-up, no app install, everyone plays on their own phone. Built with **Cloudflare Workers + Durable Objects (SQLite + WebSocket Hibernation)** in a Neon Ice-Room UI with progressive disclosure and custom inline SVG icons.
+
+## Visual walkthrough
+
+<p align="center">
+  <img src="docs/lobby-en.png" width="160" alt="Lobby with room code, share buttons, 3 players, and settings">
+  <img src="docs/role-en.png" width="160" alt="01 Secret role holographic card flipped to Truth-teller">
+  <img src="docs/reading-en.png" width="160" alt="02 Timed reading with word, category tags, and Truth-teller card back">
+  <img src="docs/discussion-en.png" width="160" alt="03 Discussion screen with circular ENOUGH buzzer">
+  <img src="docs/reveal-en.png" width="160" alt="05 Reveal answer, role badges, and updated scoreboard">
+</p>
 
 ## How a round works
 
@@ -74,7 +84,9 @@ Durable Object SQLite storage (`GameRoom`) is configured in `wrangler.jsonc` wit
 
 ## Support
 
-Free forever. If your table had a good night: https://ko-fi.com/incensestudio
+Free forever. If your table had a good night:
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/incensestudio)
 
 ## License
 

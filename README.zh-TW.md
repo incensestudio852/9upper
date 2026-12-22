@@ -1,12 +1,22 @@
 # Bluff Master · 吹水王
 
-[![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/incensestudio)
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/incensestudio)
 
 [English](README.md) · **繁體中文**
 
 **即開即玩：** https://9upper.incensestudio852.workers.dev
 
 支援 **3 至 10 位玩家** 的即時多人吹水派對遊戲 —— **毋須註冊**、唔使裝 App，每人用自己手機加入同一房間！後端採用 **Cloudflare Workers + Durable Objects（SQLite + WebSocket Hibernation）**，前端採 **Neon Ice-Room（霓虹吹水局）** 風格及漸進式介面設計。
+
+## 流程預覽
+
+<p align="center">
+  <img src="docs/lobby-zh.png" width="160" alt="大廳：房號、分享按鈕、3位玩家及設定面板">
+  <img src="docs/role-zh.png" width="160" alt="01 秘密角色：翻開全像老實人身份卡">
+  <img src="docs/reading-zh.png" width="160" alt="02 限時讀題：倒數、題目、方向標籤及老實人卡背真相">
+  <img src="docs/discussion-zh.png" width="160" alt="03 討論階段：圓形「夠啦」按鈕">
+  <img src="docs/reveal-zh.png" width="160" alt="05 揭曉答案、身份及計分榜">
+</p>
 
 ## 一個回合的流程
 
@@ -74,7 +84,9 @@ npm run deploy
 
 ## 支持開發
 
-覺得好玩？歡迎請我飲杯咖啡：https://ko-fi.com/incensestudio
+覺得好玩？歡迎請我飲杯咖啡：
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/incensestudio)
 
 ## 授權
 
