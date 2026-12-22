@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#08080D">
+  <meta name="description" content="Bluff Master 吹水王 — Real-time multiplayer bluffing party game for 3 to 10 players. No sign-up required.">
+  <title>Bluff Master · 吹水王</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Noto+Sans+TC:wght@500;700;900&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="neon-bg" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <button id="brand-btn" class="brand-mark" type="button" aria-label="Bluff Master home">
+        <span class="brand-en">BLUFF MASTER</span>
+        <span class="brand-zh" data-i18n="brand.sub">吹水王</span>
+      </button>
+
+      <div class="topbar-right">
+        <button id="room-pill" class="room-pill" type="button" hidden>
+          <span class="conn-dot" id="conn-dot"></span>
+          <span id="room-pill-code">----</span>
+        </button>
+        <button id="rules-btn" class="icon-btn" type="button" aria-label="Rules">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M9.6 9.4a2.5 2.5 0 0 1 4.8.8c0 1.6-2.4 2.1-2.4 3.6"/>
+            <path d="M12 17.2h.01"/>
+          </svg>
+        </button>
+        <button id="lang-btn" class="lang-btn" type="button">EN</button>
+      </div>
+    </header>
+
+    <div id="conn-banner" class="conn-banner" hidden></div>
+    <main id="stage" class="stage" aria-live="polite"></main>
+  </div>
+
+  <!-- Neon burst overlay for irrevocable 夠啦 / ENOUGH card -->
+  <div id="stamp-overlay" class="stamp-overlay" hidden aria-hidden="true">
+    <div class="neon-burst">
+      <svg class="ic-lg burst-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m2 2 20 20"/>
+        <path d="M18.89 13.23A7.12 7.12 0 0 0 19 12v-2"/>
+        <path d="M5 10v2a7 7 0 0 0 12 5"/>
+        <path d="M15 9.34V5a3 3 0 0 0-5.68-1.33"/>
+        <path d="M9 9v3a3 3 0 0 0 5.12 2.12"/>
+        <path d="M12 19v3"/>
+      </svg>
+      <span class="burst-word" id="stamp-overlay-word">夠啦!</span>
+      <span class="burst-sub" id="stamp-overlay-name"></span>
+    </div>
+  </div>
+
+  <!-- Modal host -->
+  <div id="modal-backdrop" class="modal-backdrop" hidden>
+    <div id="modal-card" class="modal-card" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <h2 id="modal-title"></h2>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Close">
+          <svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast notifications -->
+  <div id="toast-region" class="toast-region" aria-live="assertive"></div>
+
+  <script src="/i18n.js"></script>
+  <script src="/qr.js"></script>
+  <script src="/client.js"></script>
+</body>
+</html>
